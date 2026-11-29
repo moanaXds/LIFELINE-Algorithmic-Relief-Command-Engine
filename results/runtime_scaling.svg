@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 480" width="100%" height="100%" style="background:#0f172a; font-family:system-ui, -apple-system, sans-serif;">
+<text x="420.0" y="30" text-anchor="middle" fill="#f8fafc" font-size="18" font-weight="600">LIFELINE Mean Execution Time by Tier (Log10 Scale)</text>
+<text x="420.0" y="50" text-anchor="middle" fill="#94a3b8" font-size="12">Measured across all 9 modules (A-I) on Group 18 master_release_v1 cases</text>
+<line x1="100" y1="385.0" x2="800" y2="385.0" stroke="#334155" stroke-dasharray="4,4"/>
+<text x="88" y="389.0" text-anchor="end" fill="#94a3b8" font-size="12">1 ms</text>
+<line x1="100" y1="305.0" x2="800" y2="305.0" stroke="#334155" stroke-dasharray="4,4"/>
+<text x="88" y="309.0" text-anchor="end" fill="#94a3b8" font-size="12">10 ms</text>
+<line x1="100" y1="225.0" x2="800" y2="225.0" stroke="#334155" stroke-dasharray="4,4"/>
+<text x="88" y="229.0" text-anchor="end" fill="#94a3b8" font-size="12">100 ms</text>
+<line x1="100" y1="145.0" x2="800" y2="145.0" stroke="#334155" stroke-dasharray="4,4"/>
+<text x="88" y="149.0" text-anchor="end" fill="#94a3b8" font-size="12">1,000 ms</text>
+<line x1="100" y1="65.0" x2="800" y2="65.0" stroke="#334155" stroke-dasharray="4,4"/>
+<text x="88" y="69.0" text-anchor="end" fill="#94a3b8" font-size="12">10,000 ms</text>
+<text x="24" y="225.0" text-anchor="middle" fill="#cbd5e1" font-size="13" transform="rotate(-90 24 225.0)">Execution Time (ms, log scale)</text>
+<text x="450.0" y="448" text-anchor="middle" fill="#cbd5e1" font-size="13">Problem Complexity Tier</text>
+<text x="420.0" y="470" text-anchor="middle" fill="#64748b" font-size="11">Figure 1: Mean end-to-end engine runtime scaling from Tier S (ms) to Tiers L &amp; X (s).</text>
+<rect x="143.75" y="355.1670397623915" width="87.5" height="29.832960237608532" rx="4" fill="#38bdf8" opacity="0.9"/>
+<text x="187.5" y="347.1670397623915" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="600">2.36 ms</text>
+<text x="187.5" y="409" text-anchor="middle" fill="#f1f5f9" font-size="14" font-weight="500">Tier S</text>
+<rect x="318.75" y="255.63661600692444" width="87.5" height="129.36338399307556" rx="4" fill="#34d399" opacity="0.9"/>
+<text x="362.5" y="247.63661600692444" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="600">41.40 ms</text>
+<text x="362.5" y="409" text-anchor="middle" fill="#f1f5f9" font-size="14" font-weight="500">Tier M</text>
+<rect x="493.75" y="147.72188522969407" width="87.5" height="237.27811477030593" rx="4" fill="#fbbf24" opacity="0.9"/>
+<text x="537.5" y="139.72188522969407" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="600">924.65 ms</text>
+<text x="537.5" y="409" text-anchor="middle" fill="#f1f5f9" font-size="14" font-weight="500">Tier L</text>
+<rect x="668.75" y="148.7815433731643" width="87.5" height="236.2184566268357" rx="4" fill="#f87171" opacity="0.9"/>
+<text x="712.5" y="140.7815433731643" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="600">896.87 ms</text>
+<text x="712.5" y="409" text-anchor="middle" fill="#f1f5f9" font-size="14" font-weight="500">Tier X</text>
+<line x1="100" y1="385" x2="800" y2="385" stroke="#64748b" stroke-width="2"/>
+<line x1="100" y1="65" x2="100" y2="385" stroke="#64748b" stroke-width="2"/>
+</svg>

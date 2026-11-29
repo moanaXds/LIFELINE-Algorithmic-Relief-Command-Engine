@@ -1,0 +1,107 @@
+==========================================================================
+ LIFELINE RELIEF-COMMAND DASHBOARD | CASE: 18-47
+ Tier: X | Scenario: Outbreak Camp (ID 6)
+ Execution: Total 3106.47 ms (Load: 2403.09 ms, Exec: 698.61 ms)
+==========================================================================
+[Module A: Relief Inventory] Capacity: 40 kg | Crates: 20
+  * Optimal 0/1 Knapsack Value : 200
+  * Greedy Baseline Value      : 110 (Gap: 90)
+  * Crates Selected Count      : 2
+[Module B: Route Planning] Reachable from HQ: 1196/1196 | Targets: [684, 870, 68]
+  * Target 684 -> Cheapest Cost: 140 | Fewest-Hops: 4 (Cost: 140)
+  * Target 870 -> Cheapest Cost: 104 | Fewest-Hops: 4 (Cost: 104)
+  * Target 68 -> Cheapest Cost: 104 | Fewest-Hops: 4 (Cost: 104)
+[Module C: Rescue Scheduling] Total Windows: 2875
+  * Max Compatible Windows : 57 | Max Value Scheduled: 3738
+[Module D: Emergency Queue] Alarms: 4513 | Max Queue Depth: 19 | Avg Latency: 1.3 ticks
+[Module E: Radio Logs] Log Len: 96696 | KMP Patterns Match: True | Edit Bound OK: True
+  * Huffman Compression : 369122 bits (3.817 bits/sym, 2.096x vs ASCII)
+[Module F: Network Planning] MST Cable Cost: 38491 | Edges: 1195 | Connected Tree: True
+[Module G: Chains & Cuts]
+  * Drum Cutting (L=846) -> Optimal Revenue: 1169
+  * Matrix Chain (n=287) -> Optimal Cost: 1546866 mults
+[Module H: Hard Planning]
+  * Relief Tour Length : 16586 (Nearest-Neighbor Heuristic)
+  * Vertex Cover Size  : 102 (Greedy Max-Degree Approx)
+  * 3-SAT Satisfied    : True (DPLL, 190 clauses)
+  * Subset Sum Rations : True (Sum: 2263 == Target: 2263)
+[Module I: Nearest Sites & Checksums]
+  * Closest Sites (Eucl) : Pair (20, 181) at dist 2.2361
+  * Karatsuba Checksum   : 80d x 80d mod 1e9+7 = 758733198
+==========================================================================
+==========================================================================
+ LIFELINE RELIEF-COMMAND DASHBOARD | CASE: 18-00
+ Tier: S | Scenario: Delta Flood (ID 1)
+ Execution: Total 2719.2 ms (Load: 2716.4 ms, Exec: 2.68 ms)
+==========================================================================
+[Module A: Relief Inventory] Capacity: 60 kg | Crates: 11
+  * Optimal 0/1 Knapsack Value : 358
+  * Greedy Baseline Value      : 358 (Gap: 0)
+  * Crates Selected Count      : 5
+[Module B: Route Planning] Reachable from HQ: 12/12 | Targets: [2, 8, 3]
+  * Target 2 -> Cheapest Cost: 17 | Fewest-Hops: 1 (Cost: 17)
+  * Target 8 -> Cheapest Cost: 146 | Fewest-Hops: 4 (Cost: 201)
+  * Target 3 -> Cheapest Cost: 115 | Fewest-Hops: 4 (Cost: 170)
+[Module C: Rescue Scheduling] Total Windows: 15
+  * Max Compatible Windows : 8 | Max Value Scheduled: 298
+[Module D: Emergency Queue] Alarms: 10 | Max Queue Depth: 2 | Avg Latency: 0.0 ticks
+[Module E: Radio Logs] Log Len: 298 | KMP Patterns Match: True | Edit Bound OK: True
+  * Huffman Compression : 1427 bits (4.789 bits/sym, 1.671x vs ASCII)
+[Module F: Network Planning] MST Cable Cost: 446 | Edges: 11 | Connected Tree: True
+[Module G: Chains & Cuts]
+  * Drum Cutting (L=14) -> Optimal Revenue: 478
+  * Matrix Chain (n=4) -> Optimal Cost: 291272 mults
+[Module H: Hard Planning]
+  * Relief Tour Length : 2538 (Held-Karp Exact DP)
+  * Vertex Cover Size  : 3 (Exact Exhaustive)
+  * 3-SAT Satisfied    : True (DPLL, 23 clauses)
+  * Subset Sum Rations : True (Sum: 927 == Target: 927)
+[Module I: Nearest Sites & Checksums]
+  * Closest Sites (Eucl) : Pair (3, 4) at dist 76.0263
+  * Karatsuba Checksum   : 40d x 48d mod 1e9+7 = 213219579
+[Tier S Verification Claims]
+  * cargo_matches         : VERIFIED (MATCH)
+  * window_count_matches  : VERIFIED (MATCH)
+  * window_value_matches  : VERIFIED (MATCH)
+  * drum_matches          : VERIFIED (MATCH)
+  * tour_matches          : VERIFIED (MATCH)
+  * cover_matches         : VERIFIED (MATCH)
+==========================================================================
+==========================================================================
+ LIFELINE RELIEF-COMMAND DASHBOARD | CASE: 18-00
+ Tier: S | Scenario: Delta Flood (ID 1)
+ Execution: Total 3.34 ms (Load: 0.0 ms, Exec: 3.25 ms)
+==========================================================================
+[Module A: Relief Inventory] Capacity: 20 kg | Crates: 10
+  * Optimal 0/1 Knapsack Value : 94
+  * Greedy Baseline Value      : 55 (Gap: 39)
+  * Crates Selected Count      : 2
+[Module B: Route Planning] Reachable from HQ: 7/7 | Targets: [1, 2, 3]
+  * Target 1 -> Cheapest Cost: 4 | Fewest-Hops: 1 (Cost: 55)
+  * Target 2 -> Cheapest Cost: 2 | Fewest-Hops: 1 (Cost: 2)
+  * Target 3 -> Cheapest Cost: 24 | Fewest-Hops: 1 (Cost: 33)
+[Module C: Rescue Scheduling] Total Windows: 10
+  * Max Compatible Windows : 4 | Max Value Scheduled: 256
+[Module D: Emergency Queue] Alarms: 34 | Max Queue Depth: 11 | Avg Latency: 2.0 ticks
+[Module E: Radio Logs] Log Len: 276 | KMP Patterns Match: True | Edit Bound OK: True
+  * Huffman Compression : 1428 bits (5.174 bits/sym, 1.546x vs ASCII)
+[Module F: Network Planning] MST Cable Cost: 180 | Edges: 6 | Connected Tree: True
+[Module G: Chains & Cuts]
+  * Drum Cutting (L=5) -> Optimal Revenue: 35
+  * Matrix Chain (n=4) -> Optimal Cost: 12936 mults
+[Module H: Hard Planning]
+  * Relief Tour Length : 3548 (Held-Karp Exact DP)
+  * Vertex Cover Size  : 4 (Exact Exhaustive)
+  * 3-SAT Satisfied    : True (DPLL, 25 clauses)
+  * Subset Sum Rations : True (Sum: 4221 == Target: 4221)
+[Module I: Nearest Sites & Checksums]
+  * Closest Sites (Eucl) : Pair (3, 6) at dist 44.4072
+  * Karatsuba Checksum   : 40d x 40d mod 1e9+7 = 419684570
+[Tier S Verification Claims]
+  * cargo_matches         : VERIFIED (MATCH)
+  * window_count_matches  : VERIFIED (MATCH)
+  * window_value_matches  : VERIFIED (MATCH)
+  * drum_matches          : VERIFIED (MATCH)
+  * tour_matches          : VERIFIED (MATCH)
+  * cover_matches         : VERIFIED (MATCH)
+==========================================================================
